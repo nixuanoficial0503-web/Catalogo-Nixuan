@@ -1,0 +1,12 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [
+    "static/maely3stHavIV0hPHTJem/_ssgManifest.js",
+    "static/maely3stHavIV0hPHTJem/_buildManifest.js"
+  ],
+  "rootMainFiles": []
+}
